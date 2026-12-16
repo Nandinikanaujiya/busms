@@ -1,4 +1,4 @@
-import { BrowserRouter, Routes, Route, Navigate } from 'react-router-dom';
+import { HashRouter, Routes, Route, Navigate } from 'react-router-dom';
 import { AuthProvider, useAuth } from './context/AuthContext';
 import Navbar from './components/Navbar';
 import Footer from './components/Footer';
@@ -28,7 +28,7 @@ const AdminRoute = ({ children }) => {
 };
 
 const AppContent = () => (
-  <BrowserRouter>
+  <HashRouter>
     <div className="app">
       <Navbar />
       <main className="main-content">
@@ -49,7 +49,7 @@ const AppContent = () => (
       </main>
       <Footer />
     </div>
-  </BrowserRouter>
+  </HashRouter>
 );
 
 export default function App() {
